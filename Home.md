@@ -2,8 +2,6 @@
 
 # **Function key lock (Windows)**
 
-***
-
 ## How to use:
 * Download the exe file only (for hassle free usage)
 * Double click the icon (of exe file) to run it.
