@@ -1,8 +1,8 @@
 # **Function key lock (Windows)**
 
 ## How to use:
-Download the exe file only (for hassle free usage)
-Double click the icon (of exe file) to run it.
+* Download the exe file only (for hassle free usage)
+* Double click the icon (of exe file) to run it.
 
 (for enthusiasts I will recommend modifying the .ahk script to fulfill custom needs)
 
