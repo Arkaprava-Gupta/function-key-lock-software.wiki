@@ -2,10 +2,6 @@
 
 # **Function key lock (Windows)**
 
-
-![Screenshot_2](https://user-images.githubusercontent.com/76086728/102328648-56051d80-3fad-11eb-8c33-4e2360c525fe.png)
-
-
 ## How to use:
 * Download the exe file only (for hassle free usage)
 * Double click the icon (of exe file) to run it.
