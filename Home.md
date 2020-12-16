@@ -23,16 +23,17 @@ By this .exe file one can press these keys (listed below) without Fn key to:
 * F8: increase brightness
 
 ## Additional Benefits:
-* No reboots
-* No need to enter BIOS
+
+* ** No reboots**
+* ** No need to enter BIOS**
+* ** Not a Chinese app/software.**
+* **Size 1085 kb ...will not eat RAM like google chrome.**
+* ** No need to turn antivirus off**
+* ** No ads or trial end msgs**
 * No need to remember complex hotkeys for fn lock
 * No regedits
 * No complex setups procedures or complex UI
-* No need to turn antivirus off
-* No ads or trial end msgs
-* Size 1085 kb ...will not eat RAM like google chrome.
 * No need to provide personal data, No privacy breaches and no internet needed (will never ask for updates).
-* Not a Chinese app/software.
 * Will not ruin your keyboard like other apps.
 
 ##  Note:
