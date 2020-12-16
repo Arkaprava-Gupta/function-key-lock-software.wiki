@@ -1,4 +1,4 @@
-**** Function key lock (Windows)****
+**Function key lock (Windows)**
 
 How to use: Double click the icon (of exe file) to run it.
 
