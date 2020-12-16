@@ -15,7 +15,7 @@
 * Or in BIOS
 
 ##  Features:
-By this .exe file one can press these keys (listed below) without Fn key to:
+**By this .exe file one can press these keys (listed below) without Fn key to**:
 * F1: mute
 * F2: decrease volume
 * F3: increase volume
