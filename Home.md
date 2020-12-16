@@ -45,4 +45,4 @@ By this .exe file one can press these keys (listed below) without Fn key to:
 ***
 
 ### Credits:
- Autohotkey community for providing the code chunks ...which I later modified and made this. Icon is from the myasus app ...since i made it for my usage only...will later modify it.
+ Autohotkey community for providing the code chunks ...which I later modified and made this. Icon is from the myasus app ...since I made it for my usage only...will later modify it.
