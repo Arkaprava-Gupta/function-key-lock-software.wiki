@@ -44,6 +44,10 @@ By this .exe file one can press these keys (listed below) without Fn key to:
 * I had autohotkey preinstalled in my system.
 
 ***
+![Screenshot_1](https://user-images.githubusercontent.com/76086728/102336238-f0b62a00-3fb6-11eb-808d-e17c52caa6c9.png)
+![Screenshot_2](https://user-images.githubusercontent.com/76086728/102336241-f1e75700-3fb6-11eb-8aca-8eb98d3ccea1.png)
+
+***
 
 ### Credits:
  Autohotkey community for providing the code chunks ...which I later modified and made this. Icon is from the myasus app ...since I made it for my usage only...will later modify it.
