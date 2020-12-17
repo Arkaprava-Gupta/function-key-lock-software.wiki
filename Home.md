@@ -4,7 +4,7 @@
 
 ## How to use:
 * Download the exe file only (for hassle free usage)
-* Double click the icon (of exe file) to run it.
+* Double click the icon (of exe file) to run it or (run as administrator to run it inside PUBG Lite.)
 
 (for enthusiasts I will recommend modifying the .ahk script to fulfill custom needs)
 
@@ -31,6 +31,7 @@
 * **No need to turn antivirus off**
 * **No ads or trial end msgs**
 * **No begging for donations like other open source apps**
+* **Will not get your account banned even if ran inside game.**
 * No need to remember complex hotkeys for fn lock
 * No regedits
 * No complex setups procedures or complex UI
