@@ -30,6 +30,7 @@
 * **Size 1085 kb ...will not eat RAM like google chrome.**
 * **No need to turn antivirus off**
 * **No ads or trial end msgs**
+* **No begging for donations like other open source apps**
 * No need to remember complex hotkeys for fn lock
 * No regedits
 * No complex setups procedures or complex UI
