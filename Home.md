@@ -31,7 +31,7 @@
 * **No need to turn antivirus off**
 * **No ads or trial end msgs**
 * **No begging for donations like other open source apps**
-* **Will not get your account banned even if ran inside game.**
+* **Will not get your account banned even if ran inside game (just run it as admin before starting the game).**
 * No need to remember complex hotkeys for fn lock
 * No regedits
 * No complex setups procedures or complex UI
